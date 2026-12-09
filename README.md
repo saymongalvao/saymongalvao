@@ -1,6 +1,6 @@
 ## Olá, eu sou o Saymon 👋
 
-Desenvolvedor **front-end / full stack júnior** e estudante de Análise e Desenvolvimento de Sistemas. Gosto de transformar problemas do dia a dia em aplicações web simples de usar, do layout responsivo ao banco de dados.
+Desenvolvedor **full stack júnior** e estudante de Análise e Desenvolvimento de Sistemas. Gosto de transformar problemas do dia a dia em aplicações web simples de usar, do layout responsivo ao banco de dados.
 
 - 🔭 Buscando oportunidade **remota** como desenvolvedor júnior
 - 🌎 Inglês fluente (certificado MET)
