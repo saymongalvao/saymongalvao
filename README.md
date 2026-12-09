@@ -1,8 +1,9 @@
 ## Olá, eu sou o Saymon 👋
 
-Desenvolvedor **full stack júnior** e estudante de Análise e Desenvolvimento de Sistemas. Gosto de transformar problemas do dia a dia em aplicações web simples de usar, do layout responsivo ao banco de dados.
+Analista de **suporte de produto** e desenvolvedor **full stack júnior**, estudante de Análise e Desenvolvimento de Sistemas. Gosto de transformar problemas do dia a dia em aplicações web simples de usar, do layout responsivo ao banco de dados.
 
-- 🔭 Buscando oportunidade **remota** como desenvolvedor júnior
+- 🎧 Atuo com suporte de produto: atendimento e resolução de chamados no Salesforce
+- 🔭 Buscando oportunidade **remota** em suporte técnico/de produto ou como desenvolvedor júnior
 - 🌎 Inglês fluente (certificado MET)
 - 💬 [LinkedIn](https://www.linkedin.com/in/saymongalvao)
 
